@@ -116,7 +116,7 @@ World Action Models for Cross-Embodiment Robot Control. Team: Joshua Jerin, Krri
 - **Worked on:** Advisor assessment, final design report, traceability reconciliation, and this notebook.
 - **Decisions:** Reconciled the report with the later presentation and marked undocumented implementation and hours honestly rather than claiming completion.
 - **Hours:** 4.0 estimated hours.
-- **Blocking:** Krrish's notebook and self-assessment remain pending; actual implementation status is incomplete and the weekly time figures are estimates rather than preserved logs.
+- **Blocking:** Krrish's notebook and self-assessment were not provided by finalization; actual implementation status is incomplete and the weekly time figures are estimates rather than preserved logs.
 
 ---
 

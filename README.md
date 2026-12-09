@@ -3,7 +3,7 @@
 CS 5001 Senior Design I, Fall 2026, University of Cincinnati. Final design report (Assignment 14).
 
 > **Final-report record.** This reconciliation uses dated repository and Canvas evidence. Undocumented implementation,
-> hours, meeting details, and pending teammate inputs are labeled rather than inferred.
+> hours, meeting details, and teammate inputs not provided by finalization are labeled rather than inferred.
 
 ## Table of contents
 
@@ -214,8 +214,8 @@ privacy, security, licensing, attribution and the team's AI-use disclosure.
 
 **AI use.** Generative AI was used for drafting, formatting, document assembly, proofreading, and reconstruction
 of Joshua's notebook and individual reflection drafts from the dated project record at his direction. The report
-was assembled from the team's submitted documents. Krrish's notebook and self-assessment remain pending, and no
-personal work or reflection has been claimed for him. See [Ethics_Statement.md, section 5](docs/Ethics_Statement.md#5-ai-use-disclosure).
+was assembled from the team's submitted documents. Krrish's notebook and self-assessment were not provided by
+finalization, and no personal work or reflection has been claimed for him. See [Ethics_Statement.md, section 5](docs/Ethics_Statement.md#5-ai-use-disclosure).
 
 ---
 
@@ -233,7 +233,7 @@ personal work or reflection has been claimed for him. See [Ethics_Statement.md, 
 Individual essay files:
 
 - Joshua Jerin: [self_assessment/jerin.md](self_assessment/jerin.md), reconstructed from the dated project record at Joshua's direction.
-- Krrish Thakku Suresh: [self_assessment/thakku_suresh.md](self_assessment/thakku_suresh.md), **pending from Krrish**; no personal reflection has been invented for him.
+- Krrish Thakku Suresh: [self_assessment/thakku_suresh.md](self_assessment/thakku_suresh.md), **not provided by finalization**; no personal reflection has been invented for him.
 
 ### Readiness: least certain design element
 
@@ -307,7 +307,7 @@ The course requires at least 45 estimated hours for each member. Notebook hours 
 
 **Krrish Thakku Suresh**
 
-- Notebook: [thakku_suresh_notebook.md](notebooks/thakku_suresh_notebook.md), pending Krrish's own weekly hours and decision record.
+- Notebook: Krrish's own weekly hours and decision record were not provided by finalization; no notebook has been fabricated for him.
 - Effort: not supplied. The 53.8 hours in the Assignment 8 effort matrix are planned task effort, not actual time worked.
 - Repository evidence: six commits from September 9 through October 7 covering repository setup, project documents, user stories, the constraints-essay merge, and D0.
 
