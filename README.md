@@ -286,11 +286,11 @@ No formal team or advisor meeting minutes are committed. The dated coordination 
 
 ### 10.4 Effort evidence (45 hours per member)
 
-Hours come from each member's design notebook and must cross-check against commits and minutes.
+Hours come from each member's design notebook and must cross-check against commits and minutes. Joshua's preserved records did not include actual time logs; at his direction, his notebook uses clearly labeled reconstructed estimates totaling 45.0 hours (3.21 hours per week on average), not a claim of verified actual time.
 
 | Member | Notebook | Total hours | Commits in this repository |
 | --- | --- | --- | --- |
-| Joshua Jerin | [jerin_notebook.md](notebooks/jerin_notebook.md) | Not reliably reconstructed; no actual total claimed | 7 (Sep 18 to Nov 18; constraints essay, user stories, D2 and review notes, ethics statement, presentation) |
+| Joshua Jerin | [jerin_notebook.md](notebooks/jerin_notebook.md) | 45.0 estimated hours; average 3.21 per week; not verified actual time | 7 (Sep 18 to Nov 18; constraints essay, user stories, D2 and review notes, ethics statement, presentation) |
 | Krrish Thakku Suresh | [thakku_suresh_notebook.md](notebooks/thakku_suresh_notebook.md), pending | Pending from Krrish | 6 (Sep 9 to Oct 7; repository setup, biographies, user stories, D0) |
 
 Deliverables submitted to Canvas this term, in order: professional biography, team formation, constraints
