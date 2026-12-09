@@ -273,25 +273,43 @@ The least certain element is whether the shared 3D-flow predictor can transfer f
 - Final design-report tag: `cs5001-final`
 - Design notebooks: [notebooks/](notebooks/)
 
-### 10.3 Meeting notes
+<div class="page-break"></div>
+
+### 10.3 Meeting notes and coordination record
 
 No formal team or advisor meeting minutes are committed. The dated coordination record below comes from repository and Canvas events; it does not infer attendees, duration, or discussions that were not recorded.
 
-| Date | Record | Decision or outcome |
-| --- | --- | --- |
-| Sep 9, 2026 | Krrish created the team repository | Established the shared project record |
-| Sep 18, 2026 | Krrish merged Joshua's constraints-essay branch as PR #1 | Added the initial constraints essay |
-| Nov 18, 2026 | Presentation deck and AI-assisted pre-review submitted | Packaged the final deck; no advisor meeting was documented |
-| Dec 3, 2026 | Signed advisor assessment submitted | Prioritize a functional proof of concept and experimental evaluation before expanding infrastructure |
+**September 9, 2026 — Repository established**
 
-### 10.4 Effort evidence (45 hours per member)
+Krrish created the team repository, establishing the shared project record.
 
-Hours come from each member's design notebook and must cross-check against commits and minutes. Joshua's preserved records did not include actual time logs; at his direction, his notebook uses clearly labeled reconstructed estimates totaling 45.0 hours (3.21 hours per week on average), not a claim of verified actual time.
+**September 18, 2026 — Constraints essay merged**
 
-| Member | Notebook | Total hours | Commits in this repository |
-| --- | --- | --- | --- |
-| Joshua Jerin | [jerin_notebook.md](notebooks/jerin_notebook.md) | 45.0 estimated hours; average 3.21 per week; not verified actual time | 7 (Sep 18 to Nov 18; constraints essay, user stories, D2 and review notes, ethics statement, presentation) |
-| Krrish Thakku Suresh | [thakku_suresh_notebook.md](notebooks/thakku_suresh_notebook.md), pending | Pending from Krrish | 6 (Sep 9 to Oct 7; repository setup, biographies, user stories, D0) |
+Krrish merged Joshua's constraints-essay branch as pull request #1, adding the initial constraints essay.
+
+**November 18, 2026 — Presentation package submitted**
+
+The team submitted the presentation deck and explicitly labeled AI-assisted pre-review. No advisor meeting was documented in that submission.
+
+**December 3, 2026 — Signed advisor assessment submitted**
+
+The signed [Project Advisor Assessment](advisor_assessment/CS5001-fall-advisor-judging-rubric-2.pdf) recommends prioritizing a functional proof of concept and experimental evaluation before expanding infrastructure.
+
+### 10.4 Effort evidence
+
+The course requires at least 45 estimated hours for each member. Notebook hours must cross-check against dated artifacts, commits, and meeting records; planned effort is not proof of actual time worked.
+
+**Joshua Jerin**
+
+- Notebook: [jerin_notebook.md](notebooks/jerin_notebook.md)
+- Effort: 45.0 reconstructed estimated hours, averaging 3.21 hours per week; these are not verified actual-time records.
+- Repository evidence: seven commits from September 18 through November 18 covering the constraints essay, user stories, D2 and review notes, ethics statement, and presentation.
+
+**Krrish Thakku Suresh**
+
+- Notebook: [thakku_suresh_notebook.md](notebooks/thakku_suresh_notebook.md), pending Krrish's own weekly hours and decision record.
+- Effort: not supplied. The 53.8 hours in the Assignment 8 effort matrix are planned task effort, not actual time worked.
+- Repository evidence: six commits from September 9 through October 7 covering repository setup, project documents, user stories, the constraints-essay merge, and D0.
 
 Deliverables submitted to Canvas this term, in order: professional biography, team formation, constraints
 essay, user stories and use cases, D0, D1, D2 with peer review notes, task/timeline/effort plan, requirements
