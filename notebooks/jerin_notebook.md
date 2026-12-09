@@ -104,11 +104,11 @@ World Action Models for Cross-Embodiment Robot Control. Team: Joshua Jerin, Krri
 
 ## Week 13 (Assignment 13 due Nov 18)
 
-- **Record:** Team presentation PDF submitted Nov 18 evening ET. The preserved Canvas submission contains the deck only; no video URL or video attachment was found.
+- **Record:** Team presentation PDF submitted Nov 18 evening ET. Recorded presentation: https://youtu.be/EcFkidBva5U.
 - **Worked on:** Team oral-presentation submission and presentation materials. My individual speaking segments and peer-review entries are not recoverable from the preserved record.
 - **Decisions:** Used the final ten-slide deck as the project summary and retained the distinction between simulated examples and unproven transfer.
 - **Hours:** 4.0 estimated hours.
-- **Blocking:** The recorded-video link, speaking record, rehearsal log, and peer-review text were not found in the available submission or repository records.
+- **Blocking:** The speaking record, rehearsal log, and peer-review text were not found in the available submission or repository records.
 
 ## Week 14 (Assignments 14 and 15, due Dec 2)
 

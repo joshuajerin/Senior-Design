@@ -224,7 +224,7 @@ finalization, and no personal work or reflection has been claimed for him. See [
 - Final presentation: [WAM_Presentation_Final.pdf](Presentation/WAM_Presentation_Final.pdf) (10 slides, November 18, 2026)
 - Presentation review notes: [Advisor_Feedback.md](Presentation/Advisor_Feedback.md) ([PDF](Presentation/Advisor_Feedback.pdf)).
   This is an AI-assisted pre-review of the deck, **not** advisor comments, as it states.
-- Recorded presentation video: **No public link documented.** The preserved Assignment 12 and 13 Canvas submissions contain the slide deck but no video URL or video attachment.
+- Recorded presentation video: [YouTube — https://youtu.be/EcFkidBva5U](https://youtu.be/EcFkidBva5U).
 
 ---
 
